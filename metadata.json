@@ -1,0 +1,6 @@
+{
+  "name": "Phantom Express",
+  "description": "A 2D haunted railway adventure card game of secret missions, tactical sabotage, and the Phantom Switch.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
